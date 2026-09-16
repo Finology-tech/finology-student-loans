@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "finology-student-loans": {
+      "type": "http",
+      "url": "https://mcp.finology.tech/free"
+    }
+  }
+}

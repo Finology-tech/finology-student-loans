@@ -1,0 +1,16 @@
+{
+  "name": "finology-student-loans",
+  "displayName": "Finology Student Loans",
+  "version": "1.0.0",
+  "description": "Federal student loan repayment planning for financial advisors on the rules in effect since July 1, 2026: compare every plan a loan can elect, estimate a RAP payment, and weigh filing jointly against separately. Numbers come from Finology Software's parity-verified engine over a keyless MCP connector.",
+  "author": {
+    "name": "Finology Software",
+    "email": "support@finology.tech",
+    "url": "https://finology.tech"
+  },
+  "homepage": "https://finology.tech/agents/",
+  "repository": "https://github.com/Finology-tech/finology-student-loans",
+  "license": "MIT",
+  "keywords": ["student loans", "financial advisors", "RAP", "IBR", "PSLF", "repayment", "wealth management", "federal student aid"],
+  "mcpServers": "./.mcp.json"
+}
