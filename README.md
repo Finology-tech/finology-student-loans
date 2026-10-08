@@ -1,7 +1,7 @@
 # Finology Student Loans
 
 A Claude plugin for financial advisors who work with client federal student debt. Three skills
-over one keyless MCP connector to Finology Software's federal loan engine, on the repayment rules
+over one MCP connector to Finology Software's federal loan engine, on the repayment rules
 in effect since July 1, 2026: the Repayment Assistance Plan (RAP), the tiered Standard plan, IBR
 and ICR, with SAVE abolished and PAYE closed.
 
@@ -27,11 +27,12 @@ Claude Code:
 ```
 
 Cowork: add the plugin from this repository, or connect `https://mcp.finology.tech/free` as a
-custom connector with no authentication.
+custom connector and sign in with a free Finology Software login when prompted.
 
 ## The connector
 
-`https://mcp.finology.tech/free`, streamable HTTP, no key, read-only, rate-limited. Documentation:
+`https://mcp.finology.tech/free`, streamable HTTP, OAuth sign-in with a free Finology Software login
+(5 calculator questions in total; advisors on a paid plan also get their own clients), read-only. Documentation:
 https://finology.tech/agents/. A keyed tier with recorded, verifiable answers is available from the
 same page.
 
