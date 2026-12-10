@@ -8,7 +8,7 @@
     {
       "name": "finology-student-loans",
       "source": "./",
-      "description": "Federal student loan repayment planning for financial advisors, on the rules in effect since July 1, 2026, over Finology Software's keyless MCP connector."
+      "description": "Federal student loan repayment planning for financial advisors, on the rules in effect since July 1, 2026, over Finology Software's MCP connector, with a free Finology Software login."
     }
   ],
   "metadata": {
